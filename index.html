@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alexandrite — автор «Мусуби»</title>
+<meta name="description" content="Alexandrite — автор цикла «Мусуби» (Naruto AU). Все площадки, где читать, и Бусти с главами раньше всех.">
+<meta property="og:title" content="Alexandrite — автор «Мусуби»">
+<meta property="og:description" content="Шестилетний Наруто видит в воздухе искорки, которых не видит никто. Если соединить две, между ними появится нить. И она режет.">
+<meta property="og:image" content="img/musubi.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/owl.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0d1a;
+  --bg2:#141733;
+  --card:rgba(22,25,52,.72);
+  --line:rgba(242,201,120,.18);
+  --text:#ece6d8;
+  --muted:#a7a3b8;
+  --gold:#f2c978;
+  --gold2:#e39a4c;
+  --violet:#7b6cc4;
+  --boosty:#f15f2c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:radial-gradient(1200px 700px at 50% -10%,#2a2556 0%,transparent 60%),
+             radial-gradient(900px 600px at 100% 100%,#1c1f45 0%,transparent 55%),var(--bg);
+  color:var(--text);font:16px/1.6 Manrope,system-ui,sans-serif;min-height:100vh;overflow-x:hidden;
+}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:56px 16px 40px}
+a{color:inherit;text-decoration:none}
+
+/* hero */
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+.owl{width:132px;height:132px;border-radius:50%;object-fit:cover;
+  border:2px solid var(--gold);box-shadow:0 0 0 6px rgba(242,201,120,.08),0 0 48px rgba(242,201,120,.35)}
+h1{font:700 clamp(44px,8vw,76px)/1 "Cormorant Garamond",serif;letter-spacing:.04em;
+  background:linear-gradient(180deg,#fff6df,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{color:var(--muted);max-width:560px;font-size:17px}
+
+/* buttons */
+.cta{display:grid;gap:12px;width:100%;max-width:520px;margin-top:10px}
+.btn{display:flex;align-items:center;gap:14px;padding:16px 20px;text-align:left;border-radius:16px;
+  border:1px solid var(--line);background:var(--card);backdrop-filter:blur(6px);
+  transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);border-color:rgba(242,201,120,.5);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.btn .ic{flex:0 0 42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:18px}
+.btn b{display:block;font-size:17px}
+.btn small{display:block;color:var(--muted);font-size:13.5px;line-height:1.35}
+.btn .go{margin-left:auto;opacity:.6;font-size:20px}
+.boosty{background:linear-gradient(135deg,#ff7a3d,#e2462a);border:none;color:#fff;
+  box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 12px 40px rgba(241,95,44,.38);position:relative;overflow:hidden}
+.boosty small{color:rgba(255,255,255,.85)}
+.boosty .ic{background:rgba(255,255,255,.18)}
+.boosty::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.22) 50%,transparent 70%);
+  transform:translateX(-100%);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,60%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.tg .ic{background:#229ed9;color:#fff}
+.ds .ic{background:#5865f2}
+
+/* book */
+section{margin-top:72px}
+.label{font:600 13px/1 Manrope;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);text-align:center;margin-bottom:22px}
+.book{display:grid;grid-template-columns:260px 1fr;gap:36px;padding:28px;border-radius:24px;
+  background:linear-gradient(160deg,rgba(32,34,74,.78),rgba(16,18,40,.78));border:1px solid var(--line)}
+.cover{width:100%;height:auto;align-self:start;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.55),0 0 0 1px rgba(242,201,120,.25)}
+.book h2{font:700 46px/1 "Cormorant Garamond",serif;color:#fff6df;letter-spacing:.03em}
+.book .sub{color:var(--gold);font-weight:600;margin:6px 0 16px;font-size:14.5px;letter-spacing:.04em}
+.book p{color:#d9d3c4;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
+.chip{font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.read-title{font-weight:700;margin:20px 0 10px;color:#fff6df}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.pl{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);
+  background:rgba(255,255,255,.03);transition:background .18s,border-color .18s,transform .18s}
+.pl:hover{background:rgba(242,201,120,.08);border-color:rgba(242,201,120,.45);transform:translateY(-1px)}
+.pl b{font-size:15px}
+.pl span{font-size:12px;color:var(--muted)}
+.pl.main{border-color:rgba(241,95,44,.6);background:rgba(241,95,44,.1)}
+
+/* soon */
+.soon{text-align:center;padding:30px 20px;border-radius:20px;border:1px dashed rgba(242,201,120,.3);color:var(--muted)}
+.soon b{display:block;font:600 26px/1.2 "Cormorant Garamond",serif;color:#fff6df;margin-bottom:6px}
+
+footer{margin-top:64px;text-align:center;color:#6f6c85;font-size:13px}
+
+@media (max-width:720px){
+  main{padding-top:40px}
+  .book{grid-template-columns:1fr;padding:20px;gap:22px}
+  .cover{max-width:240px;margin:0 auto;display:block}
+  .book h2{font-size:40px;text-align:center}
+  .grid{grid-template-columns:1fr 1fr}
+  .book .sub{text-align:center}
+}
+@media (prefers-reduced-motion:reduce){.boosty::after{animation:none}.btn,.pl{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main>
+
+  <header class="hero">
+    <img class="owl" src="img/owl.jpg" alt="Сова — аватар Alexandrite" width="132" height="132">
+    <h1>Alexandrite</h1>
+    <p class="tag">Пишу «Мусуби» — историю о мальчике, который видит в воздухе искорки и учится связывать их нитью.</p>
+
+    <div class="cta">
+      <a class="btn boosty" href="https://boosty.to/alexandrite_original" target="_blank" rel="noopener">
+        <span class="ic">B</span>
+        <span><b>Бусти — читать раньше всех</b><small>Новые главы на 5–200 глав раньше бесплатных площадок и бонусы для подписчиков</small></span>
+        <span class="go">→</span>
+      </a>
+      <a class="btn tg" href="https://t.me/alexandrite_original" target="_blank" rel="noopener">
+        <span class="ic">✈</span>
+        <span><b>Telegram-канал</b><small>Анонсы каждой главы и новости автора</small></span>
+        <span class="go">→</span>
+      </a>
+      <a class="btn ds" href="https://discord.gg/jhqFYqxfwr" target="_blank" rel="noopener">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18 18 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.4C.6 9 0 13.6.3 18.1a19.8 19.8 0 0 0 6 3l1.3-2a12.8 12.8 0 0 1-2-1l.5-.4a14 14 0 0 0 11.8 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.7 19.7 0 0 0 6-3c.5-5.2-.8-9.7-3.4-13.7ZM8.5 15.3c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Zm7 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Z"/></svg></span>
+        <span><b>Discord-сервер</b><small>Вход для всех, закрытые чаты и голосовые — для подписчиков Бусти</small></span>
+        <span class="go">→</span>
+      </a>
+    </div>
+  </header>
+
+  <section id="musubi">
+    <div class="label">Произведения</div>
+    <article class="book">
+      <img class="cover" src="img/musubi.jpg" alt="Обложка «Мусуби. Нить»" width="640" height="954" loading="lazy">
+      <div>
+        <h2>Мусуби</h2>
+        <div class="sub">Нить · фанфик по «Наруто» · AU · 18+ · новая глава каждый день</div>
+        <div class="chips"><span class="chip">приключения</span><span class="chip">боевое фэнтези</span><span class="chip">AU</span><span class="chip">выходит</span></div>
+        <p>Шестилетний Наруто видит в воздухе искорки, которых не видит никто. Даже Шаринган. Если соединить две, между ними появится нить. И она режет.</p>
+        <p>AU: канон меняется с первой главы, и с каждой аркой всё сильнее.</p>
+        <p>У этой силы есть правила, цена и пределы, и Наруто учится ей годами. Сильный, но не всемогущий: в бою он больше думает, чем бьёт.</p>
+        <p>Будут смерти, война и жестокость. Будет много юмора, бани и чая на маяке.</p>
+
+        <div class="read-title">Где читать</div>
+        <div class="grid">
+          <a class="pl main" href="https://boosty.to/alexandrite_original" target="_blank" rel="noopener"><b>Бусти</b><span>раньше всех</span></a>
+          <a class="pl" href="https://ficbook.net/authors/6398407" target="_blank" rel="noopener"><b>Фикбук</b><span>бесплатно</span></a>
+          <a class="pl" href="https://author.today/u/alexandrite" target="_blank" rel="noopener"><b>Author.Today</b><span>бесплатно</span></a>
+          <a class="pl" href="https://litnet.com/ru/book/musubi-b639470" target="_blank" rel="noopener"><b>Литнет</b><span>бесплатно</span></a>
+          <a class="pl" href="https://tl.rulate.ru/book/271331" target="_blank" rel="noopener"><b>Rulate</b><span>бесплатно</span></a>
+          <a class="pl" href="https://ranobelib.me/ru/book/280864--musubi-nit" target="_blank" rel="noopener"><b>Ранобэлиб</b><span>бесплатно</span></a>
+          <a class="pl" href="https://fanfics.me/fic253047" target="_blank" rel="noopener"><b>Фанфикс</b><span>бесплатно</span></a>
+          <a class="pl" href="https://bookriver.ru/book/alexandrite-original-musubi" target="_blank" rel="noopener"><b>Букривер</b><span>бесплатно</span></a>
+          <a class="pl" href="https://www.wattpad.com/story/420561114" target="_blank" rel="noopener"><b>Wattpad</b><span>бесплатно</span></a>
+          <a class="pl" href="https://archiveofourown.org/works/96922636" target="_blank" rel="noopener"><b>AO3</b><span>бесплатно</span></a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <div class="soon"><b>Новая книга — скоро</b>Анонс первым делом появится в Telegram-канале и на Бусти.</div>
+  </section>
+
+  <footer>© Alexandrite · «Мусуби» — фанатское произведение по мотивам «Наруто» Масаси Кисимото</footer>
+</main>
+
+<script>
+/* Искорки и нити: точки дрейфуют, близкие соединяются золотой нитью */
+(()=>{
+  const c=document.getElementById('sky'),x=c.getContext('2d');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W,H,P=[],dpr=Math.min(devicePixelRatio||1,2);
+  function size(){W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.round(Math.min(90,W*H/14000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,
+      vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:Math.random()*1.6+.4,t:Math.random()*6.28}))}
+  function frame(){
+    x.clearRect(0,0,W,H);const L=Math.min(150,W/6);
+    for(let i=0;i<P.length;i++){const a=P[i];
+      for(let j=i+1;j<P.length;j++){const b=P[j],dx=a.x-b.x,dy=a.y-b.y,d=Math.hypot(dx,dy);
+        if(d<L){x.strokeStyle=`rgba(242,201,120,${(1-d/L)*.22})`;x.lineWidth=.7;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}}
+    for(const p of P){p.t+=.02;const g=.55+.45*Math.sin(p.t);
+      x.fillStyle=`rgba(255,226,160,${.35+.5*g})`;x.shadowColor='rgba(255,200,110,.9)';x.shadowBlur=8*g;
+      x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill();x.shadowBlur=0;
+      if(!reduce){p.x+=p.vx;p.y+=p.vy;if(p.x<-10)p.x=W+10;if(p.x>W+10)p.x=-10;if(p.y<-10)p.y=H+10;if(p.y>H+10)p.y=-10}}
+    if(!reduce)requestAnimationFrame(frame)}
+  addEventListener('resize',()=>{size();if(reduce)frame()});size();frame();
+})();
+</script>
+</body>
+</html>
